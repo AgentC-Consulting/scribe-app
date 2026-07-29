@@ -128,3 +128,10 @@ Built by [AgentC Consulting](https://agentc.consulting).
 Scribe is free, closed-source software — see the [license](LICENSE). It stands
 on open-source software and one openly-licensed speech model; full credits and
 their licenses are in [ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md).
+
+---
+
+<p align="center"><a href="https://agentc.consulting"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AgentC-Consulting/.github/main/brand/wordmark-dark.png">
+  <img src="https://raw.githubusercontent.com/AgentC-Consulting/.github/main/brand/wordmark-light.png" alt="AgentC Consulting" width="220">
+</picture></a></p>
