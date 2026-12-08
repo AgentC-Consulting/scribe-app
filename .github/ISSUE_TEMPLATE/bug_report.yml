@@ -54,10 +54,10 @@ body:
     attributes:
       label: Scribe version
       description: >
-        From the menu bar icon, choose About Scribe. Because beta builds share
-        one version number, also note which release you downloaded (name or
-        date).
-      placeholder: "Version 1.0.0 (beta downloaded 2026-07-18)"
+        From the menu bar icon, choose About Scribe. If it shows 1.0.0, also
+        note which release you downloaded (name or date), because several
+        builds share that number.
+      placeholder: "Version 1.0.2"
     validations:
       required: true
   - type: input

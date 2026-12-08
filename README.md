@@ -57,7 +57,7 @@ https://forum.crystal-lang.org/t/scribe-a-fully-native-notarized-macos-dictation
 
 ## Install (beta)
 
-1. Download `Scribe-Installer.dmg` from the [latest release](../../releases/latest).
+1. Download `Scribe-Free-1.0.2.dmg` from the [latest release](../../releases/latest).
 2. Open the DMG and drag **Scribe** into **Applications**.
 3. Launch Scribe from Applications. The app is code-signed and notarized —
    no security warnings expected.

@@ -13,7 +13,7 @@ Mac. This page gets you from download to your first transcript.
 
 ## Install
 
-1. Download `Scribe-Installer.dmg` from the
+1. Download `Scribe-Free-1.0.2.dmg` from the
    [latest release](https://github.com/AgentC-Consulting/scribe-app/releases/latest).
 2. Open the DMG and drag **Scribe** into **Applications**.
 3. Launch Scribe from Applications. The app is code-signed and notarized, so no
