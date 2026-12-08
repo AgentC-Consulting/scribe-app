@@ -65,7 +65,7 @@ body:
     attributes:
       label: macOS version
       description: Apple menu > About This Mac.
-      placeholder: "macOS 14.5"
+      placeholder: "macOS 26.1"
     validations:
       required: true
   - type: input
