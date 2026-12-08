@@ -1,0 +1,35 @@
+name: Cask is current
+
+# Casks/scribe.rb equals the cask in AgentC-Consulting/homebrew-tap and names
+# the latest release. The version-references check keeps the pages equal to
+# that cask. To fix a failure, follow the top of scripts/version_references.yml.
+on:
+  schedule:
+    - cron: "23 11 * * *"
+  workflow_dispatch:
+  pull_request:
+    paths: [Casks/scribe.rb, .github/workflows/cask-is-current.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  cask-is-current:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: The cask names the latest release
+        run: |
+          latest=$(gh api "repos/AgentC-Consulting/scribe-app/releases/latest" --jq .tag_name)
+          cask=v$(sed -n 's/^  version "\(.*\)"$/\1/p' Casks/scribe.rb)
+          echo "Latest release: $latest. Casks/scribe.rb: $cask."
+          test "$cask" = "$latest"
+      - name: The cask equals the one in homebrew-tap
+        if: always()
+        run: |
+          gh api -H "Accept: application/vnd.github.raw" \
+            "repos/AgentC-Consulting/homebrew-tap/contents/Casks/scribe.rb" > "$RUNNER_TEMP/scribe.rb"
+          diff -u Casks/scribe.rb "$RUNNER_TEMP/scribe.rb"

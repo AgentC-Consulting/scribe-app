@@ -9,7 +9,7 @@ Mac. This page gets you from download to your first transcript.
 ## Requirements
 
 - An Apple Silicon Mac (arm64).
-- macOS 13 or later.
+- macOS 26 or later.
 
 ## Install
 

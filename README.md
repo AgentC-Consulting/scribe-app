@@ -3,7 +3,7 @@
 <img src="docs/img/about-logo.png" width="64" alt="The Scribe app icon">
 
 **Scribe is a free, native macOS app for dictation and transcription** — built
-for Apple Silicon, macOS 13 and later. Press a global hotkey, speak, and
+for Apple Silicon, macOS 26 and later. Press a global hotkey, speak, and
 Scribe types your words at your cursor, in any app. Transcription runs
 **entirely on-device** on your Mac's Neural Engine: no cloud, no account, no
 audio ever leaves your machine.
@@ -35,9 +35,9 @@ life.
   old **audio only**, never your transcripts. See [Privacy](docs/privacy.md).
 - **No cloud, no accounts, no signup** — nothing to sign up for, nothing to
   log into, no telemetry.
-- **Free for life** — no trial, no subscription, no paywall. (A separate
-  premium product may come later; the dictation app you download today stays
-  free, permanently.)
+- **Free for life** — no trial, no subscription, no paywall. ([Scribe
+  Pro](https://agentc.consulting/scribe/pro) is a separate paid app; the
+  dictation app you download today stays free, permanently.)
 
 <img src="docs/img/menubar-icon.png" width="96" alt="The Scribe microphone icon in the macOS menu bar">
 
@@ -55,7 +55,7 @@ package Crystal calls directly; the UI is SwiftUI, driven from Crystal. Full
 story on the Crystal forum:
 https://forum.crystal-lang.org/t/scribe-a-fully-native-notarized-macos-dictation-app-written-in-crystal-free-on-device-shipping-today/9066
 
-## Install (beta)
+## Install
 
 1. Download `Scribe-Free-1.0.2.dmg` from the [latest release](../../releases/latest).
 2. Open the DMG and drag **Scribe** into **Applications**.
@@ -67,7 +67,7 @@ https://forum.crystal-lang.org/t/scribe-a-fully-native-notarized-macos-dictation
 
 <img src="docs/img/wizard-perm-step1.png" width="480" alt="Setup wizard prompting to grant Accessibility access">
 
-Requires: Apple Silicon Mac, macOS 13+.
+Requires: Apple Silicon Mac, macOS 26 or later.
 
 ## Supported languages
 
@@ -108,7 +108,7 @@ Full guides live in [`docs/`](docs/README.md):
 
 ## Reporting problems
 
-This is a beta for testers — bugs and rough edges expected. Open an
+Found a bug? Open an
 [issue](../../issues/new/choose) and pick the **Bug report** template; it walks
 you through what happened, what you expected, and the version and permission
 details we need. For private or security reports, email

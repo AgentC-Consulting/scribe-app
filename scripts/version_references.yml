@@ -1,7 +1,8 @@
 # Where this repository shows its current version. Read by
 # scripts/version_references.rb. After a release, copy Casks/scribe.rb from
 # AgentC-Consulting/homebrew-tap, then run
-# `ruby scripts/version_references.rb write`. CI runs `check`.
+# `ruby scripts/version_references.rb write`. CI runs `check`, and
+# .github/workflows/cask-is-current.yml fails each day until that is done.
 # In every `text`, {version} stands for the version and the rest is literal.
 
 # The one place the version is typed, beside the sha256 of its download.
