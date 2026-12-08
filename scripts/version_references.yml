@@ -1,0 +1,26 @@
+# Where this repository shows its current version. Read by
+# scripts/version_references.rb. After a release, copy Casks/scribe.rb from
+# AgentC-Consulting/homebrew-tap, then run
+# `ruby scripts/version_references.rb write`. CI runs `check`.
+# In every `text`, {version} stands for the version and the rest is literal.
+
+# The one place the version is typed, beside the sha256 of its download.
+source: {path: Casks/scribe.rb, text: "\n  version \"{version}\"\n"}
+
+# Text that `write` updates. Each is in its file once, or `count:` times.
+# When other text is joined to the version by a hyphen, include it.
+references:
+  - {path: README.md, text: "Download `Scribe-Free-{version}.dmg` from"}
+  - {path: docs/getting-started.md, text: "Download `Scribe-Free-{version}.dmg` from"}
+  - {path: .github/ISSUE_TEMPLATE/bug_report.yml, text: "placeholder: \"Version {version}\""}
+
+# Files searched for the current version typed anywhere else.
+scan:
+  - README.md
+  - docs/**/*.md
+  - .github/SUPPORT.md
+  - .github/ISSUE_TEMPLATE/*.yml
+
+# Sentences, as {path, text}, whose numbers stay as written: another
+# project's version, a past release.
+allowed_text: []

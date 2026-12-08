@@ -56,10 +56,9 @@ happened more than an hour ago, change `--last 1h` to a longer window, such as
 Click the Scribe menu bar icon and choose **About Scribe**. The window shows the
 app name, its version, and the path to the logs folder.
 
-> **Note:** The About window shows Version 1.0.0. Because the beta builds share
-> that version number, please also tell us which release you downloaded (the
-> release name or date) when you report a problem, so we can match it to the
-> exact build.
+> **Note:** If the About window shows Version 1.0.0, please also tell us which
+> release you downloaded (the release name or date) when you report a problem.
+> Several builds share that number, so we need it to find the exact build.
 
 ## Crash reports
 
